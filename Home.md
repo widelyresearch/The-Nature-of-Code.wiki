@@ -7,5 +7,5 @@ En esta cuenta, colaboramos – por ahora – profesores y alumnos del programa 
 El objetivo de este proyecto es traducir la edición actual del libro como un ejercicio de aprendizaje para nuestros estudiantes, y también como una forma de devolver a la comunidad open source aunque esta vez ¡en español!
 
 Las páginas más actualizadas de este wiki son:
-* [Asignación de Capítulos](https://github.com/disenoudd/La-Naturaleza-del-Codigo/wiki/Asignaci%C3%B3n-por-Cap%C3%ADtulos-del-Libro)
-* [Glosario](https://github.com/disenoudd/La-Naturaleza-del-Codigo/wiki/Glosario)
+* [Asignación de Capítulos](https://github.com/disenoudd/The-Nature-of-Code/wiki/Asignaci%C3%B3n-de-cap%C3%ADtulos)
+* [Glosario](https://github.com/disenoudd/The-Nature-of-Code/wiki/Glosario)
