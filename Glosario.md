@@ -5,7 +5,7 @@ Acordadas
 - [x] **Display**: Mostrar
 - [x] **h**: alto
 - [x] **Random Walk**: Caminata aleatoria
-- [x] **Random Walks** : Caminata aleatoria  
+- [x] **Random Walks** : Caminatas aleatorias  
 - [x] **Random Walker**: Caminante aleatorio
 - [x] **Step**: Paso
 - [x] **w**: ancho
