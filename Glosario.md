@@ -1,7 +1,7 @@
 Hay palabras y conceptos que tienen más de una traducción. En este listado podemos agregarlas, y resolver cuál es el acuerdo común para usarlas.
 
 Acordadas
-- [x] **Choice : Alternativa  
+- [x] **Choice** : Alternativa  
 - [x] **Display**: Mostrar
 - [x] **h**: alto
 - [x] **Random Walk**: Caminata aleatoria
