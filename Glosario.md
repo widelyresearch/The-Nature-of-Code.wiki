@@ -10,11 +10,7 @@ Acordadas
 - [x] **Step**: Paso
 - [x] **w**: ancho
 - [x] **Walker**: Caminante
-
+- [x] **sketch**: sketch (hacer el contexto de que Processing usa esta palabra)
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador
-- [ ] **sketch**: dibujo, bosquejo, programa? Propongo mantener "sketch". 
-
-
-
