@@ -1,8 +1,20 @@
-Random Walks : Caminata Aleatoria  
-Random Walker : Caminante Aleatorio  
-Walker : Caminante  
-step : paso  
-choice : alternativa  
-display : mostrar  
-w : ancho  
-h : alto  
+Hay palabras y conceptos que tienen más de una traducción. En este listado podemos agregarlas, y resolver cuál es el acuerdo común para usarlas.
+
+Acordadas
+- [x] **Choice : Alternativa  
+- [x] **Display**: Mostrar
+- [x] **h**: alto
+- [x] **Random Walk**: Caminata aleatoria
+- [x] **Random Walks** : Caminata aleatoria  
+- [x] **Random Walker**: Caminante aleatorio
+- [x] **Step**: Paso
+- [x] **w**: ancho
+- [x] **Walker**: Caminante
+
+
+En Discusión
+- [ ] **Computer**: Computador v/s Computadora v/s Ordenador
+- [ ] **sketch**: dibujo, bosquejo, programa? Propongo mantener "sketch". 
+
+
+
