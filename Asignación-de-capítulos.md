@@ -7,7 +7,7 @@
 4. Pascuala: I.6 Perlin Noise (A Smoother Approach)  
 5. Sergio: I.7 Onward 
 
-**Vectores:**
+**Vectores:**  
 1. Nicolás:
 2. Paloma: 1.3 Vector Addition
 3. Vicente:
