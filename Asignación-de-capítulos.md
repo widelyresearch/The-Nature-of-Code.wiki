@@ -8,9 +8,9 @@
 5. Sergio: I.7 Onward 
 
 **Vectores:**  
-1. Nicolás:
-2. Paloma: 1.3 Vector Addition
-3. Vicente:
-4. Pascuala:
-5. Sergio:
+1. Nicolás:  
+2. Paloma: 1.3 Vector Addition  
+3. Vicente:  
+4. Pascuala:  
+5. Sergio:  
 6. Laura: Introducción - 1.1
