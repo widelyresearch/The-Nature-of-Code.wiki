@@ -12,5 +12,5 @@
 2. Paloma: 1.3 Vector Addition  
 3. Vicente:  
 4. Pascuala:  
-5. Sergio:  
-6. Laura: Introducción - 1.1 Vectors, You Complete Me
+5. Sergio: Introducción ya está hecha  
+6. Laura: 1.1 Vectors, You Complete Me
