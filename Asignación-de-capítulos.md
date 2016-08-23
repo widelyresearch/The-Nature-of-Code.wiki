@@ -1,16 +1,24 @@
 ##Asignación de secciones de capítulos:
 
 **Introducción:**  
-1. Nicolás: I.1 - I.3  
-2. Paloma: I.4 A Normal Distribution of Random Numbers  
-3. Vicente: I.5 A Custom Distribution of Random Numbers  
-4. Pascuala: I.6 Perlin Noise (A Smoother Approach)  
-5. Sergio: I.7 Onward 
+I.1 Random Walks: **Nicolás**  
+I.2 The Random Walker Class: **Nicolás**  
+I.3 Probability and Non-Uniform Distributions: **Nicolás**  
+I.4 A Normal Distribution of Random Numbers: **Paloma**  
+I.5 A Custom Distribution of Random Numbers: **Vicente**  
+I.6 Perlin Noise (A Smoother Approach): **Pascuala**  
+I.7 Onward: **Sergio**  
 
 **Vectores:**  
-1. Nicolás:  
-2. Paloma: 1.3 Vector Addition  
-3. Vicente:  
-4. Pascuala:  
-5. Sergio: Introducción ya está hecha  
-6. Laura: 1.1 Vectors, You Complete Me
+Introducción: **Sergio**  
+1.1 Vectors, You Complete Me: **Laura**  
+1.2 Vectors for Processing Programmers  
+1.3 Vector Addition: **Paloma**  
+1.4 More Vector Math  
+1.5 Vector Magnitude  
+1.6 Normalizing Vectors  
+1.7 Vector Motion: Velocity: **Nicolás**  
+1.8 Vector Motion: Acceleration  
+1.9 Static vs. Non-Static Functions  
+1.10 Interactivity with Acceleration  
+The Ecosystem Project
