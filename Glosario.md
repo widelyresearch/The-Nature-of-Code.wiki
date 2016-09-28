@@ -11,8 +11,8 @@ Acordadas
 - [x] **w**: ancho
 - [x] **Walker**: Caminante
 - [x] **sketch**: sketch (hacer el contexto de que Processing usa esta palabra)
+- [x] **Location**: Localización
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador
 - [ ] **Bouncing Ball**: Pelota que rebota
-- [ ] **Location**: locación v/s posición v/s ubicación
