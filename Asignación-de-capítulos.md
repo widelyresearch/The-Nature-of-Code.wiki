@@ -12,7 +12,7 @@ I.7 Onward: **Sergio**
 **Vectores:**  
 Introducción: **Sergio**  
 1.1 Vectors, You Complete Me  
-1.2 Vectors for Processing Programmers: **Pascuala** 
+1.2 Vectors for Processing Programmers: **Pascuala**  
 1.3 Vector Addition: **Paloma**  
 1.4 More Vector Math  
 1.5 Vector Magnitude  
