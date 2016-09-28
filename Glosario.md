@@ -12,6 +12,7 @@ Acordadas
 - [x] **Walker**: Caminante
 - [x] **sketch**: sketch (hacer el contexto de que Processing usa esta palabra)
 - [x] **Location**: Localización
+- [x] **Class** (en el texto): Clase 
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador
