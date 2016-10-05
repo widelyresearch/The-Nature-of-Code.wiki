@@ -14,11 +14,23 @@ Introducción: **Sergio**
 1.1 Vectors, You Complete Me: **Paloma**  
 1.2 Vectors for Processing Programmers: **Pascuala**  
 1.3 Vector Addition: **Paloma**  
-1.4 More Vector Math  
-1.5 Vector Magnitude  
-1.6 Normalizing Vectors  
+
+Difícil  
+1.4 More Vector Math  **Paloma**  
+
+Estos dos se pueden hacer juntos  
+1.5 Vector Magnitude **Pascuala**  
+1.6 Normalizing Vectors  **Pascuala** 
+
+Difícil  
 1.7 Vector Motion: Velocity: **Nicolás**  
+
+No tan difícil como los **Difícil**  
 1.8 Vector Motion: Acceleration  
-1.9 Static vs. Non-Static Functions  
+
+1.9 Static vs. Non-Static Functions **Nicolás**   
+
+Largo pero no difícil  
 1.10 Interactivity with Acceleration  
-The Ecosystem Project
+The Ecosystem Project **Nicolás**  
+
