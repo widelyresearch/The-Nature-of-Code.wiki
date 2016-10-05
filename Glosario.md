@@ -7,13 +7,13 @@ Acordadas
 - [x] **Random Walk**: Caminata aleatoria
 - [x] **Random Walks** : Caminatas aleatorias  
 - [x] **Random Walker**: Caminante aleatorio
-- [x] **Step**: Paso
+- [x] **Step**: Paso `step`
 - [x] **w**: ancho
 - [x] **Walker**: Caminante
 - [x] **sketch**: sketch (hacer el contexto de que Processing usa esta palabra)
-- [x] **Location**: Localización
+- [x] **Location**: Ubicación `ubicacion`
 - [x] **Class** (en el texto): Clase 
+- [x] **Bouncing Ball**: Pelota saltarina
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador
-- [ ] **Bouncing Ball**: Pelota que rebota
