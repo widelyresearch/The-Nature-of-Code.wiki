@@ -18,4 +18,5 @@ Acordadas
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador  
-- [ ] **object-oriented-programming**: OOP (por sus siglas en inglés)
+- [ ] **object-oriented-programming**: OOP (por sus siglas en inglés)  
+- [ ] **Mover**: Mover
