@@ -26,7 +26,7 @@ Difícil
 1.7 Vector Motion: Velocity: **Nicolás**  
 
 No tan difícil como los **Difícil**  
-1.8 Vector Motion: Acceleration  
+1.8 Vector Motion: Acceleration  **Paloma**    
 
 1.9 Static vs. Non-Static Functions **Nicolás**   
 
