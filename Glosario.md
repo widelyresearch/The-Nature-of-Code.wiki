@@ -14,6 +14,7 @@ Acordadas
 - [x] **Location**: Ubicación `ubicacion`
 - [x] **Class** (en el texto): Clase 
 - [x] **Bouncing Ball**: Pelota saltarina
+- [x] **Motion**: Movimiento
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador
