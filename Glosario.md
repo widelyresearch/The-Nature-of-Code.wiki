@@ -15,6 +15,7 @@ Acordadas
 - [x] **Class** (en el texto): Clase 
 - [x] **Bouncing Ball**: Pelota saltarina
 - [x] **Motion**: Movimiento
+- [x] **checkEdges**: comprobarBordes
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador  
