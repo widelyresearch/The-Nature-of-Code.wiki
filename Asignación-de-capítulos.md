@@ -34,3 +34,6 @@ Largo pero no difícil
 1.10 Interactivity with Acceleration  **Paloma**   
 The Ecosystem Project **Nicolás**  
 
+**Fuerzas:**  
+Introducción: **Pascuala**  
+2.1 Forces and Newton’s Laws of Motion: **Pascuala**  
