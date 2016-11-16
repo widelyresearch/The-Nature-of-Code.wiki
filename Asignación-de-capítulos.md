@@ -31,6 +31,6 @@ No tan difícil como los **Difícil**
 1.9 Static vs. Non-Static Functions **Nicolás**   
 
 Largo pero no difícil  
-1.10 Interactivity with Acceleration  
+1.10 Interactivity with Acceleration  **Paloma**   
 The Ecosystem Project **Nicolás**  
 
