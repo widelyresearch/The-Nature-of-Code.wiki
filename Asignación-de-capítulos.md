@@ -27,3 +27,4 @@ The Ecosystem Project **Nicolás**
 Introducción: **Pascuala**  
 2.1 Forces and Newton’s Laws of Motion: **Pascuala**  
 2.2 Forces and Processing—Newton’s Second Law as a Function: **Paloma**   
+2.3 Force Accumulation: **Paloma**   
