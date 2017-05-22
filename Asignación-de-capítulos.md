@@ -30,3 +30,4 @@ Introducción: **Pascuala**
 2.3 Force Accumulation: **Paloma**   
 2.4 Dealing with Mass: **Paloma**   
 2.5 Creating Forces: **Paloma**   
+2.6 Gravity on Earth and Modeling a Force: **Paloma**   
