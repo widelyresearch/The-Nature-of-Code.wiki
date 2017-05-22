@@ -16,6 +16,7 @@ Acordadas
 - [x] **Bouncing Ball**: Pelota saltarina
 - [x] **Motion**: Movimiento
 - [x] **checkEdges**: comprobarBordes
+- [x] **update**: actualizar
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador  
