@@ -17,10 +17,10 @@ Acordadas
 - [x] **Motion**: Movimiento
 - [x] **checkEdges**: comprobarBordes
 - [x] **update**: actualizar
+- [x] **Mover**: Caminante
 
 En Discusión
 - [ ] **Computer**: Computador v/s Computadora v/s Ordenador  
 - [ ] **object-oriented-programming**: OOP (por sus siglas en inglés)  
-- [ ] **Mover**: Corredor (opción)
 - [ ] **Movers**: 
 - [ ] **Array**: 
